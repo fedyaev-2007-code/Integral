@@ -82,7 +82,7 @@ begin
   readln(tempB);
   originalA := tempA;
   originalB := tempB;
-  if tempA < tempB then
+  if tempA <= tempB then
   begin
     a := tempA;
     b := tempB;
@@ -305,4 +305,5 @@ begin
         end;
     end;
   until false;
+
 end.
